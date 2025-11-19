@@ -1,0 +1,14 @@
+.cardTop {
+    width: 90%;
+    height: 50%;
+    color: black;
+    margin: auto;
+}
+
+.cardBottom {
+    top: 160px;
+    width: 90%;
+    border-radius: 15px;
+    color: black;
+    margin: auto;
+}
